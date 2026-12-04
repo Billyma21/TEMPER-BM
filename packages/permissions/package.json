@@ -19,7 +19,7 @@
     "matrix": "tsx scripts/matrix.ts"
   },
   "dependencies": {
-    "@casl/ability": "^6.8.4"
+    "@casl/ability": "^7.1.3"
   },
   "devDependencies": {
     "tsx": "^4.20.6",
