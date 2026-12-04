@@ -41,7 +41,7 @@
     "@swc/core": "^1.16.22",
     "@types/cookie-parser": "^1.4.9",
     "@types/express": "^5.0.3",
-    "@types/node": "^22.18.0",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "@types/qrcode": "^1.5.6",
     "@types/supertest": "^7.2.1",
