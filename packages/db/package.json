@@ -30,7 +30,7 @@
     "@temper/permissions": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^22.18.0",
+    "@types/node": "^26.6.11",
     "prisma": "7.10.1",
     "tsx": "^4.20.6",
     "typescript": "~5.9.3",
